@@ -219,16 +219,3 @@ The `cloudscale` graph takes the same question/context and returns `response`.
 Schema inspection does not load credentials or source models. Stop other
 processes using the same embedded Qdrant path before executing Studio queries.
 
-## Limitations
-
-Free endpoints can return 429s, timeouts or malformed output. Model-assisted
-verification is not a guarantee of correctness; check evidence for consequential
-decisions. The saved 12-case diagnostic benchmark predates the latest recovery
-fixes and is not a measurement of this revision. Isolated retrieval/generation
-evaluation adapters and the Jev routing comparison remain separate planned work.
-
-The supplied SLA contains conflicting Starter-tier wording; answers should
-acknowledge it when relevant. Missing policy clauses, unknown currency and
-unavailable records must remain explicit. This prototype has no authentication,
-tenant authorization, streaming or durable multi-turn memory. The brief does
-not require a production deployment, GPU or graphical interface.
